@@ -1,0 +1,495 @@
+/* ====================================
+1. SELECTOR UNIVERSAL Y VARIABLES DE COLOR
+======================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #FAF9F6;
+    color: #1E1E24;
+}
+
+/* Imagenes fluidas para comportamientos responsive */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ======================================
+2. CABECERA Y NAVEGACIÓN
+   ====================================== */
+.cabecera {
+    background-color: #1E1E24;
+    color: #FFFFFF;
+    padding: 20px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    border-bottom: 4px solid #2F536B;  /* Azul grisaceo institucional */
+}
+
+.logo-club {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: #FFFFFF;
+    padding: 3px;
+}
+
+.cabecera h1 {
+    font-size: 2rem;
+    letter-spacing: 0.5px;
+    color: #FFFFFF;
+}
+
+.menu {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #2F536B;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.menu a {
+    display: block;
+    padding: 14px 22px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 8px;
+    margin: 4px 0;
+}
+
+/* Pseudo-clases de enlace en orden Love Hate */
+a:link {
+    color: #1E1E24;
+}
+
+a:visited {
+    color: #3A3A44;
+}
+
+a:hover {
+    color: #2F536B;
+    text-decoration: underline;
+}
+
+a:active {
+    color: #2F536B;
+}
+
+/* Estilo especifico para los enlaces del menu */
+.menu a:link,
+.menu a:visited {
+    color: #1E1E24;
+}
+
+.menu a:hover {
+    background-color: #2F536B;
+    color: #FFFFFF;
+}
+
+/* ======================================
+3. CONTENIDO PRINCIPAL Y BLOQUES
+   ====================================== */
+main {
+    max-width: 1000px;
+    margin: 28px auto;
+    padding: 0 16px;
+}
+
+.contenedor-principal {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    margin-bottom: 24px;
+}
+
+.contenedor-principal .bloque-contenido {
+    flex: 2;
+    margin-bottom: 0;
+}
+
+.panel-lateral {
+    flex: 1;
+    background-color: #c1c418;
+    border: 1px solid #e4e11a;
+    border-left: 5px solid #2F536B;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.bloque-contenido {
+    background-color: #FFFFFF;
+    border: 1px solid #EAE5DC;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 12px rgba(30, 30, 36, 0.04);
+}
+
+#presentacion {
+    border-top: 5px solid #2F536B;
+}
+
+h2 {
+    color: #1E1E24;
+    font-size: 1.5rem;
+    margin-bottom: 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #FFE2CE;
+}
+
+h3 {
+    color: #2F536B;
+    font-size: 1.15rem;
+    margin-bottom: 6px;
+}
+
+p {
+    margin-bottom:  12px;
+}
+
+.destacado {
+    background-color: #FFE6D5;
+    color: #2F536B;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.noticia-breve {
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px dashed #E6C3A8;
+}
+
+.noticia-breve:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+/* ========================================
+   4.  BOTONES, LISTAS Y MULTIMEDIA
+   ======================================== */
+.acciones-rapidas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.botton-principal,
+.botton-secundario {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+    font-size: 1rem;
+}
+
+.botton-principal:link,
+.botton-principal:visited,
+button.botton-principal {
+    background-color: #2F536B;
+    color: #FFFFFF;
+}
+
+.botton-principal:hover,
+button.botton-principal:hover {
+    background-color: #2F536B;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.botton-secundario:link,
+.botton-secundario:visited {
+    background-color: #1E1E24;
+    color: #FFFFFF;
+}
+
+.botton-secundario:hover {
+    background-color: #34343E;
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.contenedor-multimedia {
+    margin-top: 16px;
+    text-align: center;
+}
+
+video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid #1E1E24;
+}
+
+.lista-pasos,
+.lista-servicios {
+    padding-left: 22px;
+}
+
+.lista-pasos li, 
+.lista-servicios li {
+    margin-bottom: 8px; 
+}
+
+/* =======================================
+   5. GALERÍA DE TARJETAS Y TABLAS
+   ======================================= */
+   .galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top:  16px;
+   }
+
+   .tarjeta {
+    width: 31.3%;
+    background-color: #ebedbf;
+    border: 1px solid #2F536B;
+    border-radius: 10px;
+    padding: 14px;
+   }
+
+   .tarjeta > img {
+    border-radius: 8px;
+    margin-bottom: 10px;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+   }
+
+   .imagenes-lado-a-lado {
+    display: flex;
+    gap: 10px;
+   }
+
+   .imagenes-lado-a-lado img {
+    width: 50%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+   }
+
+   figcaption {
+    font-size: 0.92rem;
+    color: #4A4A55;
+   }
+
+   table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 16px;
+    background-color: #FFFFFF;
+   }
+
+   caption {
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #1E1E24;
+    text-align: left;
+   }
+
+   th,
+   td {
+    border: 1px solid #DFD7C8;
+    padding: 12px;
+    text-align: left;
+   }
+
+   th {
+    border: 1px solid #DFD7C8;
+    padding: 12px;
+    text-align: left;
+   }
+
+   th {
+    background-color: #1E1E24;
+    color: #FFFFFF;
+   }
+
+   tr:nth-child(even) {
+    background-color: #FFF9F4;
+   }
+
+   /* ==================================
+      6. FORMULARIO DE SOCIO
+      ================================== */
+      .formulario-socio {
+        margin-top: 18px;
+      }
+
+      .campo-formulario {
+        margin-bottom: 16px;
+      }
+
+      .fila-campos {
+        display: flex;
+        gap: 16px;
+      }
+
+      .fila-campos .campo-formulario {
+        flex: 1;
+      }
+
+      label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 6px;
+        color: #1E1E24;
+      }
+
+      input[type="text"],
+      input[type="number"],
+      input[type="email"],
+      input[type="tel"],
+      input[type="date"],
+      select,
+      textarea {
+        width: 100%;
+        padding: 10px 12px;
+        border: 1px solid #CFC8BC;
+        border-radius: 8px;
+        font-family: inherit;
+        font-size: 1rem;
+        background-color: #FAF9F6;
+      }
+
+      input:focus,
+      select:focus,
+      textarea:focus {
+        outline: none;
+        border-color: #2F536B;
+        background-color: #FFFFFF;
+      }
+
+      .titulo-grupo {
+        font-weight: 800;
+        margin-bottom: 6px;
+      }
+
+      .opciones-linea {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .opciones-linea label {
+        display: inline;
+        font-weight: 400;
+        margin-bottom: 0;
+        margin-right: 12px;
+      }
+
+      .campo-checkbox {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 20px;
+      }
+
+      .campo-checkbox label {
+        margin-bottom: 0;
+        font-weight: 400;
+      }
+
+      /* ================================
+         7. PIE DE PÁGINA
+         ================================ */
+         .pie-pagina {
+            background-color: #1E1E24;
+            color: #e4e11a;
+            text-align: center;
+            padding: 22px 16px;
+            margin-top: 40px;
+            border-top: 4px solid #e4e11a;
+         }
+
+         .pie-pagina a:link,
+         .pie-pagina a:visited {
+            color: #e4e11a;
+         }
+
+         .pie-pagina a:hover {
+            color: #FFFFFF;
+         }
+
+
+     /* ==========================================
+        8. MEDIA QUERIES (SIEMPRE AL FINAL DEL CSS)
+        =========================================== */
+
+    /* Tables y pantallas medianas (hasta 768)  */
+    @media (max-width: 768px) {
+        .contenedor-principal {
+            flex-direction: column;
+        }
+
+        .panel-lateral {
+            width: 100%;
+        }
+
+        .tarjeta {
+            width: 48%;
+        }
+
+        .fila-campos {
+            flex-direction: column;
+            gap: 0;
+        }
+    }
+
+    /* Celulares (hasta 480)  */
+    @media (max-width: 480px) {
+        
+        .cabecera {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .cabecera h1 {
+            font-size: 1.5rem;
+        }
+
+        .menu ul {
+            flex-direction: column;
+            padding: 8px;
+        }
+
+        .menu a {
+            text-align: center;
+            padding: 12px;
+        }
+
+        .tarjeta {
+            width: 100%;
+        }
+
+        table {
+            font-size: 0.85rem;
+        }
+
+        th,
+        td {
+            padding: 8px 6px;
+        }
+    }
+
+        
